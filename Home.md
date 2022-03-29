@@ -30,7 +30,7 @@ f sdlfkjs dlfkjsdlf jsldkfj lskdjf
 sdfsldkfjl sdkfjl skdjf
 sdflskdjf sdlfkjs dflksjdl fsjdlfk slfjksd
 
-![screenshot-1](/images/test.png)
+![screenshot-1](https://github.com/Alzi/green-persons/blob/main/docs/backend_open_person_menu.jpg)
 
 
 
