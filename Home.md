@@ -1,34 +1,14 @@
-Willkommen im _green-persons_ Wiki!
-===================================
+Willkommen im _Grüne Personen_ Wiki!
+====================================
 
-[[chapter one|chapter_1]]
+Das Plugin ermöglicht es Personen, die auf der Website dargestellt werden sollen im Backend zu erstellen und verwalten. Durch die Zuweisung der Personen zu sog. __Abteilungen__ lassen sich sehr leicht z.B. Mitarbeitergruppen erstellen.
 
-asdlfkjsldfkj slkdf
-sdflksjd flksj lsfkdj lsdkjfl skdjfs
-df sldkfj sdlkfjsd
-f sdlfkjs dlfkjsdlf jsldkfj lskdjf
-sdfsldkfjl sdkfjl skdjf
-sdflskdjf sdlfkjs dflksjdl fsjdlfk slfjksd
+## Person erstellen
 
-dfsldfk jsdlfkjsdl
-asdlfkjsldfkj slkdf
-sdflksjd flksj lsfkdj lsdkjfl skdjfs
-df sldkfj sdlkfjsd f sdlfkjs dlfkjsdlf jsldkfj lskdjf
-sdfsldkfjl sdkfjl skdjf
-sdflskdjf sdlfkjs dflksjdl fsjdlfk slfjksd
-asdlfkjsldfkj slkdf
-sdflksjd flksj lsfkdj lsdkjfl skdjfs
-df sldkfj sdlkfjsd
-f sdlfkjs dlfkjsdlf jsldkfj lskdjf
-sdfsldkfjl sdkfjl skdjf
-sdflskdjf sdlfkjs dflksjdl fsjdlfk slfjksd
+Im Wordpress-Backend wurde ein neuer Menüpunkt _Personen_ hinzugefügt. Dort gibt es auch die Unterpunkte _Alle Personen_, um die Personen genau wie auch _Beiträge_ oder _Seiten_ in einer Liste darzustellen, _Erstellen_, um direkt eine neue Person anzulegen und _Abteilugen_.
 
-asdlfkjsldfkj slkdf
-sdflksjd flksj lsfkdj lsdkjfl skdjfs
-df sldkfj sdlkfjsd
-f sdlfkjs dlfkjsdlf jsldkfj lskdjf
-sdfsldkfjl sdkfjl skdjf
-sdflskdjf sdlfkjs dflksjdl fsjdlfk slfjksd
+
+
 
 ![screenshot-1](https://github.com/Alzi/green-persons/blob/main/docs/backend_open_person_menu.jpg)
 
