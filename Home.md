@@ -1,11 +1,11 @@
 Willkommen im _Grüne Personen_ Wiki!
 ====================================
 
-Das Plugin ermöglicht es Personen, die auf der Website dargestellt werden sollen im Backend zu erstellen und verwalten. Durch die Zuweisung der Personen zu sog. __Abteilungen__ lassen sich sehr leicht z.B. Mitarbeitergruppen erstellen.
+Das Plugin ermöglicht es Personen, die auf der Website dargestellt werden sollen im Backend zu erstellen und verwalten. Durch die Zuweisung der Personen zu sog. **Abteilungen** lassen sich sehr leicht z.B. Mitarbeitergruppen erstellen.
 
 ## Person erstellen
 
-Im Wordpress-Backend wurde ein neuer Menüpunkt _Personen_ hinzugefügt. Dort gibt es auch die Unterpunkte _Alle Personen_, um die Personen genau wie auch _Beiträge_ oder _Seiten_ in einer Liste darzustellen, _Erstellen_, um direkt eine neue Person anzulegen und _Abteilugen_.
+Im Wordpress-Backend wurde ein neuer Menüpunkt _Personen_ hinzugefügt. Dort gibt es auch die Unterpunkte *Alle Personen*, um die Personen genau wie auch _Beiträge_ oder _Seiten_ in einer Liste darzustellen, _Erstellen_, um direkt eine neue Person anzulegen und _Abteilugen_.
 
 
 
