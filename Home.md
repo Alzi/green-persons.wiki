@@ -5,7 +5,13 @@ Das Plugin ermöglicht es Personen, die auf der Website dargestellt werden solle
 
 ## Person erstellen
 
-Im Wordpress-Backend wurde ein neuer Menüpunkt **Personen** hinzugefügt. Dort gibt es auch die Unterpunkte **Alle Personen**, um die Personen genau wie auch _Beiträge_ oder _Seiten_ in einer Liste darzustellen, **Erstellen**, um direkt eine neue Person anzulegen und **Abteilugen**.
+Im Wordpress-Backend wurde ein neuer Menüpunkt **Personen** hinzugefügt. Dort gibt es auch die Unterpunkte:
+
+* **Alle Personen** um die Personen genau wie auch _Beiträge_ oder _Seiten_ in einer Liste darzustellen
+* **Erstellen** um direkt eine neue Person anzulegen 
++ **Abteilugen** um Gruppierungen von Personen anzulegen
+
+
 
 
 
