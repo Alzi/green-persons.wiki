@@ -7,9 +7,20 @@ Das Plugin fügt einen neuen **Inhaltstyp** (custom post type) **Personen** zur 
 
 ## Person erstellen
 
-Im Wordpress-Backend wurde ein neuer Menüpunkt **Personen** hinzugefügt. Hierüber kann eine Person ganz ähnlich eines Beitrages oder einer Seite erstellt werden. Dort gibt es dann aber auch - anders als bei den Standard Inhaltstypen - Felder in welchen Daten eingegeben werden können, die im Frontend dann, auf ganz bestimmte Weise und bei jeder Person gleich, angezeigt werden.
+Im Wordpress-Backend wurde ein neuer Menüpunkt **Personen** hinzugefügt. Hierüber kann eine Person ganz ähnlich eines Beitrages oder einer Seite erstellt werden. Dort gibt es allerdings dann zusätzlich Felder für einige personenbezogene Daten.
 
 ![screenshot-1](https://github.com/Alzi/green-persons/blob/main/docs/backend_open_person_menu.jpg)
+
+## Abteilungen
+
+Abteilungen funktionieren wie Kategorien bei Beiträgen. Sie können entweder über das Menü aufgerufen werden (Personen -> Abteilungen) oder innerhalb der Bearbeitung der Person in der rechten Seitenleiste in der Box **Abteilung** zugewiesen und neu angelegt werden.
+
+![screenshot-2](https://github.com/Alzi/green-persons/blob/main/docs/scr_abteilungen.jpg)
+
+![screenshot-3](https://github.com/Alzi/green-persons/blob/main/docs/scr_sidebar_abteilungen.jpg)
+
+
+
 
 
 
