@@ -23,11 +23,18 @@ Abteilungen funktionieren wie Kategorien bei Beiträgen. Sie können entweder ü
 | Titelform | Hier kann z.B. eine Abkürzung benutzt werden. Sie darf nur einmal verwendet werden und wird im Shortcode z.B in der Form `abteilung="lgs"` benutzt. |
 | Beschreibung | Hier kann eine ausführliche Beschreibung der Gruppe stehen (optional)
 
-| Screenshot | Erklärung | Screenshot | Erklärung |
-|---|---|---|---|
-| ![screenshot-3][img-4] | **Ansicht Team**<br>Hier werden angezeigt:<br>- Das **Beitragsbild**<br>- Die **Tätigkeit**<br>- Links zu **Website**, **E-Mail** und Social-Media Daten als Icons<br>- Die **Adresse** (nur wenn eingetragen)<br>- **Telefon1**<br>- **Telefon2** | ![screenshot-3][img-5] | **Ansicht Detail** |
+## Shortcodes
+
+Mit Shortcodes wird unserem Plugin mitgeteilt, welche Daten es auf der Website in welcher Art darstellen soll.
 
 
+| Screenshot | Erklärung |
+|---|---|
+| ![screenshot-3][img-4] | **Ansicht Team**<br>Hier werden angezeigt:<br>- Das **Beitragsbild**<br>- Die **Tätigkeit**<br>- Links zu **Website**, **E-Mail** und **Social-Media-Platformen** als Icons<br>- Die **Adresse** (nur wenn eingetragen)<br>- **Telefon1**<br>- **Telefon2** |
+
+| Screenshot | Erklärung |
+|---|---|
+|  ![screenshot-3][img-5] | **Ansicht Detail**<br>Hier werden angezeigt:<br>- Das **Beitragsbild**<br>- Die **Kurzinfo**<br>- Links zu **Website**, **E-Mail** und **Social-Media-Platformen** als Icons<br>- Die **Adresse** (nur wenn eingetragen)<br>- **Telefon1**<br>- **Telefon2** |
 
 
 [img-1]:https://github.com/Alzi/green-persons/blob/main/docs/backend_open_person_menu.jpg "Backend, Person bearbeiten"
