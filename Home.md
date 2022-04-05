@@ -19,14 +19,13 @@ Abteilungen funktionieren wie Kategorien bei Beiträgen. Sie können entweder ü
 
 | Parameter | Erklärung |
 |---|---|
-| Name | So wird die Abteilung im Backend angezeigt. Also z.B. in der Auflistung der Personen und beim Bearbeiten der Person in der Sidebar |
-| Titelform | Hier kann z.B. eine Abkürzung benutzt werden. Sie darf nur einmal verwendet werden und wird im Shortcode z.B in der Form `abteilung="lgs"` benutzt. |
-| Beschreibung | Hier kann eine ausführliche Beschreibung der Gruppe stehen (optional)
+| Name | So wird die **Abteilung** im Backend angezeigt. Also z.B. in der Auflistung der Personen und beim Bearbeiten der Person in der Sidebar |
+| Titelform | Hier kann ganz gut eine Abkürzung benutzt werden. Sie darf nur einmal verwendet werden und wird dann im Shortcode in der Form `abteilung="lgs"` benutzt. |
+| Beschreibung | Hier kann eine ausführliche Beschreibung der **Abteilung** stehen (optional)
 
 ## Shortcodes
 
-Mit Shortcodes wird unserem Plugin mitgeteilt, welche Daten es auf der Website in welcher Art darstellen soll.
-
+Mit Shortcodes wird unserem Plugin mitgeteilt, welche Daten es auf der Website in welcher Art darstellen soll. Im Wordpress-Editor fügt man einen Block 'Shortcode' hinzu und dort trägt man in Zeile dann die Anweisung in der Form `[shortcodename parameter1="wert1" parameter2="wert2"...]` ein.
 
 | Screenshot | Erklärung |
 |---|---|
