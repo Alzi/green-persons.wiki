@@ -92,7 +92,7 @@ Durch optionale Parameter kann die Darstellung noch angepasst werden:
 
 | Screenshot | Default-Ansicht |
 |---|---|
-|  ![screenshot-7][img-7] | Hier werden angezeigt:<br>- Das **Beitragsbild**<br>- Der **Listenplatz**<br>-Falls die Person direkt kandidiert, der Wahlkreis<br>- Links zu **Website**, **E-Mail** und **Social-Media-Platformen** als Icons<br>- Der Button **Details** mit Link zur Personenseite |
+|  ![screenshot-7][img-7] | Hier werden angezeigt:<br>- Das **Beitragsbild**<br>- Der **Listenplatz**<br>- Falls die Person direkt kandidiert, der Wahlkreis<br>- Links zu **Website**, **E-Mail** und **Social-Media-Platformen** als Icons<br>- Der Button **Details** mit Link zur Personenseite |
 
 Durch optionale Parameter kann die Darstellung noch angepasst werden:
 
