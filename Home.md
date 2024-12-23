@@ -88,6 +88,20 @@ Durch optionale Parameter kann die Darstellung noch angepasst werden:
 |---|---|
 |  ![screenshot-6][img-6] | `[personen-detail abteilung="marc" jobinfo="ja" adresse="ja" telefon="ja"]` |
 
+#### personen-landesliste
+
+| Screenshot | Default-Ansicht |
+|---|---|
+|  ![screenshot-7][img-7] | Hier werden angezeigt:<br>- Das **Beitragsbild**<br>- Der **Listenplatz**<br>-Falls die Person direkt kandidiert, der Wahlkreis<br>- Links zu **Website**, **E-Mail** und **Social-Media-Platformen** als Icons<br>- Der Button **Details** mit Link zur Personenseite |
+
+Durch optionale Parameter kann die Darstellung noch angepasst werden:
+
+| Parameter | möglicher Wert | Erklärung
+|---|---|---|
+| abteilung | \<Titel der Abteilung\> | _obligatorisch_ Welche Abteilung soll angezeigt werden? (Hier empfiehlt es sich die Wahl zu benennen |
+| jobinfo | ja | _optional_ Die Tätigkeitsbeschreibung wird angezeigt |
+| kurzinfo | ja | _optional_ Die Kurzinfo wird eingeblendet |
+
 
 [img-1]:https://github.com/Alzi/green-persons/blob/main/docs/backend_open_person_menu.jpg "Backend, Person bearbeiten"
 [img-2]:https://github.com/Alzi/green-persons/blob/main/docs/scr_abteilungen.jpg "Backend, Abteilungen bearbeiten"
@@ -95,3 +109,5 @@ Durch optionale Parameter kann die Darstellung noch angepasst werden:
 [img-4]:https://github.com/Alzi/green-persons/blob/main/docs/scr_person_team.jpg "Frontend Darstellung einer Person in der Ansicht \"Team\""
 [img-5]:https://github.com/Alzi/green-persons/blob/main/docs/scr_person_detail.jpg "Frontend Darstellung einer Person in der Ansicht \"Detail\""
 [img-6]:https://github.com/Alzi/green-persons/blob/main/docs/scr_person_team_extra.jpg "Frontend Darstellung einer Person in der Ansicht \"Team\" mit zusätzlichen Infos"
+[img-7]:https://github.com/Alzi/green-persons/blob/main/docs/scr_person_landesliste.jpg "Frontend Darstellung einer Person in der Ansicht \"Landesliste\""
+[img-8]:https://github.com/Alzi/green-persons/blob/main/docs/scr_person_direktliste.jpg "Frontend Darstellung einer Person in der Ansicht \"Direktliste\""
