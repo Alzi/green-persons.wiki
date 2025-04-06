@@ -103,11 +103,11 @@ Durch optionale Parameter kann die Darstellung noch angepasst werden:
 | kurzinfo | ja | _optional_ Die Kurzinfo wird eingeblendet |
 
 
-[img-1]:https://github.com/Alzi/green-persons/blob/main/docs/backend_open_person_menu.jpg "Backend, Person bearbeiten"
-[img-2]:https://github.com/Alzi/green-persons/blob/main/docs/scr_abteilungen.jpg "Backend, Abteilungen bearbeiten"
-[img-3]:https://github.com/Alzi/green-persons/blob/main/docs/scr_sidebar_abteilungen.jpg "Metabox 'Abteilungen' in der Sidebar"
-[img-4]:https://github.com/Alzi/green-persons/blob/main/docs/scr_person_team.jpg "Frontend Darstellung einer Person in der Ansicht \"Team\""
-[img-5]:https://github.com/Alzi/green-persons/blob/main/docs/scr_person_detail.jpg "Frontend Darstellung einer Person in der Ansicht \"Detail\""
-[img-6]:https://github.com/Alzi/green-persons/blob/main/docs/scr_person_team_extra.jpg "Frontend Darstellung einer Person in der Ansicht \"Team\" mit zusätzlichen Infos"
-[img-7]:https://github.com/Alzi/green-persons/blob/main/docs/scr_person_landesliste.jpg "Frontend Darstellung einer Person in der Ansicht \"Landesliste\""
-[img-8]:https://github.com/Alzi/green-persons/blob/main/docs/scr_person_direktliste.jpg "Frontend Darstellung einer Person in der Ansicht \"Direktliste\""
+[img-1]:img/backend_open_person_menu.jpg "Backend, Person bearbeiten"
+[img-2]:img/scr_abteilungen.jpg "Backend, Abteilungen bearbeiten"
+[img-3]:img/scr_sidebar_abteilungen.jpg "Metabox 'Abteilungen' in der Sidebar"
+[img-4]:img/scr_person_team.jpg "Frontend Darstellung einer Person in der Ansicht \"Team\""
+[img-5]:img/scr_person_detail.jpg "Frontend Darstellung einer Person in der Ansicht \"Detail\""
+[img-6]:img/scr_person_team_extra.jpg "Frontend Darstellung einer Person in der Ansicht \"Team\" mit zusätzlichen Infos"
+[img-7]:img/scr_person_landesliste.jpg "Frontend Darstellung einer Person in der Ansicht \"Landesliste\""
+[img-8]:img/scr_person_direktliste.jpg "Frontend Darstellung einer Person in der Ansicht \"Direktliste\""
